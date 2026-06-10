@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch21-l0-01",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "semantic roles",
+    "weirdness_level": 0,
+    "fact": "Semantic roles describe the relationship between a predicate and its participants, such as agent, patient, instrument, location, and time.",
+    "source_note": "Paraphrased from chapter 21's introduction to semantic roles."
+  },
+  {
+    "id": "ch21-l0-02",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "FrameNet",
+    "weirdness_level": 0,
+    "fact": "FrameNet represents meaning through frames: conceptual situations evoked by words, with frame elements filling the roles in those situations.",
+    "source_note": "Paraphrased from chapter 21's discussion of frame semantics and FrameNet."
+  },
+  {
+    "id": "ch21-l0-03",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "PropBank",
+    "weirdness_level": 0,
+    "fact": "PropBank labels predicate arguments with numbered roles like Arg0 and Arg1, whose specific meanings are defined separately for each predicate sense.",
+    "source_note": "Paraphrased from chapter 21's discussion of PropBank rolesets."
+  },
+  {
+    "id": "ch21-l1-01",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "semantic role labeling",
+    "weirdness_level": 1,
+    "fact": "Semantic role labeling gives every phrase near a predicate a little job badge, so the sentence knows who did what to whom, where, and when.",
+    "source_note": "Playful phrasing based on chapter 21's description of the SRL task."
+  },
+  {
+    "id": "ch21-l1-02",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "selectional preferences",
+    "weirdness_level": 1,
+    "fact": "Selectional preferences are a predicate's taste profile: eat usually wants food, while admire is much happier with a person, idea, or achievement.",
+    "source_note": "Playful phrasing based on chapter 21's treatment of selectional restrictions and preferences."
+  },
+  {
+    "id": "ch21-l1-03",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "automatic SRL systems",
+    "weirdness_level": 1,
+    "fact": "An SRL system reads a sentence like a casting sheet, matching each word span to the predicate role it is auditioning for.",
+    "source_note": "Playful phrasing based on chapter 21's account of automatic semantic role labeling."
+  },
+  {
+    "id": "ch21-l2-01",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "PropBank arguments",
+    "weirdness_level": 2,
+    "fact": "PropBank's numbered arguments are like reusable masks in a dim hallway: Arg0 may look like an agent for one verb and something stranger for the next.",
+    "source_note": "Strange analogy tied to chapter 21's explanation that numbered PropBank roles depend on predicate-specific rolesets."
+  },
+  {
+    "id": "ch21-l2-02",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "implicit arguments",
+    "weirdness_level": 2,
+    "fact": "Implicit argument detection searches the surrounding text for missing participants, like noticing a chair is still warm after the noun quietly left the room.",
+    "source_note": "Strange analogy tied to chapter 21's discussion of implicit arguments in semantic role labeling."
+  },
+  {
+    "id": "ch21-l2-03",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "FrameNet frames",
+    "weirdness_level": 2,
+    "fact": "A FrameNet frame is a semantic room that appears when a word is spoken, already furnished with roles waiting for occupants.",
+    "source_note": "Strange analogy tied to chapter 21's discussion of frames and frame elements."
+  },
+  {
+    "id": "ch21-l3-01",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Sedlec Ossuary in Czechia is decorated with human bones from thousands of people.",
+    "source_note": "Unrelated factual source: Sedlec Ossuary official site."
+  },
+  {
+    "id": "ch21-l3-02",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Capuchin Catacombs of Palermo display thousands of mummified bodies, including the famously preserved Rosalia Lombardo.",
+    "source_note": "Unrelated factual source: Catacombe dei Cappuccini Palermo official information."
+  },
+  {
+    "id": "ch21-l3-03",
+    "chapter_number": 21,
+    "chapter_title": "Semantic Role Labeling",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Adipocere, sometimes called corpse wax, can form when body fat turns into a waxy, soap-like material in damp conditions.",
+    "source_note": "Unrelated factual source: National Library of Medicine forensic literature on adipocere."
+  }
+]

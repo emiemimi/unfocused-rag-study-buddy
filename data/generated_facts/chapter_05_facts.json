@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch05-l0-01",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Distributional hypothesis",
+    "weirdness_level": 0,
+    "fact": "The distributional hypothesis says that words occurring in similar contexts tend to have related meanings.",
+    "source_note": "Paraphrases Chapter 5's introduction to distributional meaning."
+  },
+  {
+    "id": "ch05-l0-02",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Vector semantics",
+    "weirdness_level": 0,
+    "fact": "Word embeddings represent lexical meaning with dense vectors whose dimensions are learned from patterns in text.",
+    "source_note": "Based on Chapter 5's explanation of dense vector representations."
+  },
+  {
+    "id": "ch05-l0-03",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Cosine similarity",
+    "weirdness_level": 0,
+    "fact": "Cosine similarity compares the direction of two vectors and is commonly used to estimate semantic similarity between embeddings.",
+    "source_note": "Summarizes Chapter 5's discussion of comparing word vectors."
+  },
+  {
+    "id": "ch05-l1-01",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Semantic neighborhoods",
+    "weirdness_level": 1,
+    "fact": "In an embedding space, words with similar habits tend to become neighbors, like regulars choosing the same corner of a cafe.",
+    "source_note": "Playful phrasing for Chapter 5's idea of semantic proximity."
+  },
+  {
+    "id": "ch05-l1-02",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Skip-gram",
+    "weirdness_level": 1,
+    "fact": "Skip-gram trains a target word to predict nearby context words, basically asking it to recognize its usual entourage.",
+    "source_note": "Playful paraphrase of Chapter 5's skip-gram training objective."
+  },
+  {
+    "id": "ch05-l1-03",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Sparse and dense vectors",
+    "weirdness_level": 1,
+    "fact": "Sparse count vectors are giant checklists, while dense embeddings compress the clues into a smaller suitcase.",
+    "source_note": "Playful analogy for Chapter 5's contrast between sparse and dense representations."
+  },
+  {
+    "id": "ch05-l2-01",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Negative sampling",
+    "weirdness_level": 2,
+    "fact": "Negative sampling makes a word reject random impostor neighbors, like a tiny semantic bouncer checking IDs in the dark.",
+    "source_note": "Strange analogy tied to Chapter 5's account of word2vec training."
+  },
+  {
+    "id": "ch05-l2-02",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "GloVe",
+    "weirdness_level": 2,
+    "fact": "GloVe listens to co-occurrence ratios as if the corpus were muttering secret coordinates through the walls.",
+    "source_note": "Strange analogy for Chapter 5's description of the GloVe model."
+  },
+  {
+    "id": "ch05-l2-03",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "Analogy evaluation",
+    "weirdness_level": 2,
+    "fact": "Analogy tests make embeddings complete word equations like a calculator that woke up knowing royal family drama.",
+    "source_note": "Strange but chapter-tied phrasing for Chapter 5's embedding analogy examples."
+  },
+  {
+    "id": "ch05-l3-01",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In 1986, Lake Nyos released a cloud of carbon dioxide that suffocated more than a thousand people and many animals nearby.",
+    "source_note": "Unrelated factual source: USGS, Lake Nyos disaster."
+  },
+  {
+    "id": "ch05-l3-02",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In 1980, a drilling accident at Lake Peigneur turned a shallow Louisiana lake into a giant whirlpool and temporarily reversed a canal.",
+    "source_note": "Unrelated factual source: Smithsonian Magazine, Lake Peigneur drilling disaster."
+  },
+  {
+    "id": "ch05-l3-03",
+    "chapter_number": 5,
+    "chapter_title": "Embeddings",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In 1970, Oregon officials tried to dispose of a dead whale with dynamite and showered the beach with pieces of whale.",
+    "source_note": "Unrelated factual source: Oregon Historical Society, exploding whale."
+  }
+]

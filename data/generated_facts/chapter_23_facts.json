@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch23-l0-01",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Coreference resolution",
+    "weirdness_level": 0,
+    "fact": "Coreference resolution is the task of finding discourse entities in a text and determining which mentions refer to the same entity.",
+    "source_note": "Paraphrased from chapter 23's introduction and task definition."
+  },
+  {
+    "id": "ch23-l0-02",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Mention detection",
+    "weirdness_level": 0,
+    "fact": "Mention detection identifies the text spans that constitute mentions, often proposing candidates broadly before later filtering.",
+    "source_note": "Paraphrased from chapter 23.3 on mention detection."
+  },
+  {
+    "id": "ch23-l0-03",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Entity linking",
+    "weirdness_level": 0,
+    "fact": "Entity linking associates a mention in text with a representation of a real-world entity in a knowledge base or ontology.",
+    "source_note": "Paraphrased from chapter 23.7 on entity linking."
+  },
+  {
+    "id": "ch23-l1-01",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Information status",
+    "weirdness_level": 1,
+    "fact": "Information status is the chapter's way of asking whether a noun phrase is a brand-new guest, an inferable plus-one, or someone already in the room.",
+    "source_note": "Playful paraphrase of chapter 23.1.2 on new, inferable, and evoked entities."
+  },
+  {
+    "id": "ch23-l1-02",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Mention-ranking models",
+    "weirdness_level": 1,
+    "fact": "A mention-ranking model lines up possible antecedents and lets the highest-scoring one take the pronoun home.",
+    "source_note": "Playful paraphrase of chapter 23.4.2 on mention-ranking architecture."
+  },
+  {
+    "id": "ch23-l1-03",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Winograd schemas",
+    "weirdness_level": 1,
+    "fact": "Winograd Schema problems are pronoun puzzles where grammar shows up with a clipboard, then common sense has to do the actual work.",
+    "source_note": "Playful paraphrase of chapter 23.9 on Winograd Schema problems."
+  },
+  {
+    "id": "ch23-l2-01",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Discourse models",
+    "weirdness_level": 2,
+    "fact": "A discourse model is a quiet little evidence locker where every introduced entity waits under a tag until a later pronoun comes tapping at the glass.",
+    "source_note": "Strange analogy based on chapter 23's description of discourse models."
+  },
+  {
+    "id": "ch23-l2-02",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Neural span representations",
+    "weirdness_level": 2,
+    "fact": "In e2e-coref, a span can be represented by its first token, last token, and most important token, like pinning a linguistic specimen at three points so it stops wriggling.",
+    "source_note": "Strange analogy based on chapter 23.6.1 on computing span representations."
+  },
+  {
+    "id": "ch23-l2-03",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "Coreference evaluation",
+    "weirdness_level": 2,
+    "fact": "Coreference evaluation compares system clusters against gold clusters like two maps of the same haunted house, counting which rooms still connect to the same ghosts.",
+    "source_note": "Strange analogy based on chapter 23.8 on comparing hypothesis and reference chains."
+  },
+  {
+    "id": "ch23-l3-01",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Winchester Mystery House contains stairways that lead into ceilings and doors that open onto drops.",
+    "source_note": "Unrelated factual source: Winchester Mystery House official history."
+  },
+  {
+    "id": "ch23-l3-02",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Blood Falls in Antarctica looks like a wound in the ice because iron-rich salty water oxidizes when exposed to air.",
+    "source_note": "Unrelated factual source: National Science Foundation, Blood Falls."
+  },
+  {
+    "id": "ch23-l3-03",
+    "chapter_number": 23,
+    "chapter_title": "Coreference Resolution and Entity Linking",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "A 1920s fad called radium water sold radioactive drinks as health products before people understood how bad that idea was.",
+    "source_note": "Unrelated factual source: Museum of Radiation and Radioactivity, radium water products."
+  }
+]

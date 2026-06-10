@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch17-l0-01",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "sequence labeling",
+    "weirdness_level": 0,
+    "fact": "Sequence labeling assigns a label to each token in a sequence, using the surrounding context to choose labels that fit the sentence.",
+    "source_note": "Paraphrased from chapter 17's overview of sequence labeling."
+  },
+  {
+    "id": "ch17-l0-02",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "part-of-speech tagging",
+    "weirdness_level": 0,
+    "fact": "Part-of-speech tagging marks each word with a grammatical category such as noun, verb, adjective, or preposition.",
+    "source_note": "Paraphrased from chapter 17's discussion of POS tagging."
+  },
+  {
+    "id": "ch17-l0-03",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "named entity recognition",
+    "weirdness_level": 0,
+    "fact": "Named entity recognition identifies spans of text that refer to entities such as people, organizations, locations, dates, and quantities.",
+    "source_note": "Paraphrased from chapter 17's discussion of named entity recognition."
+  },
+  {
+    "id": "ch17-l1-01",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "tag ambiguity",
+    "weirdness_level": 1,
+    "fact": "A POS tagger has to notice when a word changes costumes, because book can walk in as a noun or sprint in as a verb.",
+    "source_note": "Playful phrasing based on chapter 17's treatment of POS ambiguity."
+  },
+  {
+    "id": "ch17-l1-02",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "BIO tagging",
+    "weirdness_level": 1,
+    "fact": "BIO tagging gives named entities little name badges: B starts the guest list, I keeps the party together, and O waits outside.",
+    "source_note": "Playful phrasing based on chapter 17's NER labeling schemes."
+  },
+  {
+    "id": "ch17-l1-03",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "Viterbi decoding",
+    "weirdness_level": 1,
+    "fact": "Viterbi decoding is the tagger's breadcrumb trail, keeping the best previous step so the whole sentence can find its way home.",
+    "source_note": "Playful phrasing based on chapter 17's use of dynamic programming for sequence tagging."
+  },
+  {
+    "id": "ch17-l2-01",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "hidden Markov models",
+    "weirdness_level": 2,
+    "fact": "An HMM tagger treats each hidden part of speech like a shadow behind the word, guessing which shadow most likely cast the next token.",
+    "source_note": "Strange analogy tied to chapter 17's HMM model for POS tagging."
+  },
+  {
+    "id": "ch17-l2-02",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "unknown words",
+    "weirdness_level": 2,
+    "fact": "Unknown-word features inspect suffixes and capitalization like a forensic team dusting a fresh token for grammatical fingerprints.",
+    "source_note": "Strange analogy tied to chapter 17's feature templates for unknown words."
+  },
+  {
+    "id": "ch17-l2-03",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "NER boundaries",
+    "weirdness_level": 2,
+    "fact": "NER boundary errors are tiny containment failures: the model bags half an entity and leaves the rest breathing in the sentence.",
+    "source_note": "Strange analogy tied to chapter 17's span labeling and NER evaluation concerns."
+  },
+  {
+    "id": "ch17-l3-01",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Argentine lake duck has a corkscrew-shaped penis that can be about as long as the bird's body.",
+    "source_note": "Unrelated factual source: Scientific American, Argentine lake duck anatomy."
+  },
+  {
+    "id": "ch17-l3-02",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Female spotted hyenas give birth through an enlarged clitoris-like structure, making birth unusually dangerous.",
+    "source_note": "Unrelated factual source: Smithsonian National Zoo, spotted hyena biology."
+  },
+  {
+    "id": "ch17-l3-03",
+    "chapter_number": 17,
+    "chapter_title": "Sequence Labeling for Parts of Speech and Named Entities",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Phineas Gage survived after an iron tamping rod passed through his skull, becoming one of neuroscience's most famous injury cases.",
+    "source_note": "Unrelated factual source: Smithsonian Magazine, Phineas Gage."
+  }
+]

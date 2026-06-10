@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch07-l0-01",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "pretraining",
+    "weirdness_level": 0,
+    "fact": "Large language models are pretrained by repeatedly predicting the next token from prior context in very large text collections.",
+    "source_note": "Paraphrased from chapter 7's introduction to pretraining."
+  },
+  {
+    "id": "ch07-l0-02",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "language model architecture",
+    "weirdness_level": 0,
+    "fact": "Chapter 7 distinguishes three major language model architectures: encoders, decoders, and encoder-decoders.",
+    "source_note": "Paraphrased from chapter 7 section 7.1."
+  },
+  {
+    "id": "ch07-l0-03",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "evaluation and safety",
+    "weirdness_level": 0,
+    "fact": "LLMs can be evaluated with perplexity, downstream task accuracy, fairness measures, and resource factors such as memory, compute, and energy use.",
+    "source_note": "Paraphrased from chapter 7's evaluation discussion."
+  },
+  {
+    "id": "ch07-l1-01",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "conditional generation",
+    "weirdness_level": 1,
+    "fact": "Conditional generation lets an LLM keep writing from a prompt, like a very statistical improv partner waiting for its cue.",
+    "source_note": "Playful phrasing based on chapter 7 section 7.2."
+  },
+  {
+    "id": "ch07-l1-02",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "prompting",
+    "weirdness_level": 1,
+    "fact": "A prompt is the text you hand to the model to steer it, which makes prompt engineering the art of asking the machine with fewer mixed signals.",
+    "source_note": "Playful phrasing based on chapter 7's prompting discussion."
+  },
+  {
+    "id": "ch07-l1-03",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "temperature sampling",
+    "weirdness_level": 1,
+    "fact": "Temperature sampling adjusts the model's confidence dial: low temperature keeps it buttoned-up, while high temperature lets more oddball words into the room.",
+    "source_note": "Playful phrasing based on chapter 7's decoding discussion."
+  },
+  {
+    "id": "ch07-l2-01",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "autoregressive generation",
+    "weirdness_level": 2,
+    "fact": "An autoregressive decoder writes like a corridor that bricks itself behind every step: each generated token becomes part of the next prediction's wall.",
+    "source_note": "Strange analogy tied to chapter 7's left-to-right generation explanation."
+  },
+  {
+    "id": "ch07-l2-02",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "data contamination",
+    "weirdness_level": 2,
+    "fact": "Data contamination is an exam answer key dissolving into the training soup, so the model may look wise because it already swallowed the test.",
+    "source_note": "Strange analogy tied to chapter 7's evaluation warning about public benchmarks."
+  },
+  {
+    "id": "ch07-l2-03",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "hallucination",
+    "weirdness_level": 2,
+    "fact": "A hallucinating LLM can sound like a confident archive clerk calmly handing you a birth certificate for a person who never existed.",
+    "source_note": "Strange analogy tied to chapter 7's ethical and safety discussion."
+  },
+  {
+    "id": "ch07-l3-01",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "A pigment called mummy brown was historically made using ground-up Egyptian mummies.",
+    "source_note": "Unrelated factual source: National Geographic, mummy brown pigment."
+  },
+  {
+    "id": "ch07-l3-02",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Marie Curie's notebooks are still radioactive enough that researchers handle them with protective equipment.",
+    "source_note": "Unrelated factual source: Bibliothèque nationale de France / Wellcome Collection notes on Curie papers."
+  },
+  {
+    "id": "ch07-l3-03",
+    "chapter_number": 7,
+    "chapter_title": "Large Language Models",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Lead acetate was once called sugar of lead because it tastes sweet, which is a deeply cursed feature for a poison.",
+    "source_note": "Unrelated factual source: Encyclopaedia Britannica, lead acetate."
+  }
+]

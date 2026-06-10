@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch11-l0-01",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "information retrieval",
+    "weirdness_level": 0,
+    "fact": "Information retrieval returns documents that match a user's information need, usually expressed as a query and often presented as a ranked list.",
+    "source_note": "Paraphrased from chapter 11's introduction and summary of information retrieval."
+  },
+  {
+    "id": "ch11-l0-02",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "sparse retrieval",
+    "weirdness_level": 0,
+    "fact": "Sparse retrieval represents queries and documents with word-count vectors weighted by methods such as tf-idf or BM25, then compares them with similarity measures such as cosine.",
+    "source_note": "Paraphrased from chapter 11's discussion of sparse vector document scoring."
+  },
+  {
+    "id": "ch11-l0-03",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "question answering evaluation",
+    "weirdness_level": 0,
+    "fact": "Question answering systems are commonly evaluated with exact match for fixed answers, token F1 for free text, and mean reciprocal rank for ranked answer lists.",
+    "source_note": "Paraphrased from chapter 11's section on evaluating question answering."
+  },
+  {
+    "id": "ch11-l1-01",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "inverted index",
+    "weirdness_level": 1,
+    "fact": "An inverted index is the search engine's backstage clipboard: each term keeps a list of the documents where it shows up.",
+    "source_note": "Playful paraphrase based on chapter 11's explanation of inverted indexes."
+  },
+  {
+    "id": "ch11-l1-02",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "dense retrieval",
+    "weirdness_level": 1,
+    "fact": "Dense retrieval lets BERT-like encoders turn a query and documents into vectors, then checks which document is hanging out closest in embedding space.",
+    "source_note": "Playful paraphrase based on chapter 11's neural retrieval section."
+  },
+  {
+    "id": "ch11-l1-03",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "retrieval-augmented generation",
+    "weirdness_level": 1,
+    "fact": "RAG makes the language model bring notes to the exam by putting retrieved passages into the prompt before it starts answering.",
+    "source_note": "Playful paraphrase based on chapter 11's description of retrieval-augmented generation."
+  },
+  {
+    "id": "ch11-l2-01",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "BM25",
+    "weirdness_level": 2,
+    "fact": "BM25 treats rare query terms like they arrived wearing warning bells, while repeated terms eventually stop screaming louder just because they keep appearing.",
+    "source_note": "Strange analogy tied to chapter 11's term weighting and BM25 ranking discussion."
+  },
+  {
+    "id": "ch11-l2-02",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "retriever-reader architecture",
+    "weirdness_level": 2,
+    "fact": "In retriever-reader QA, the retriever drags possible evidence into the room and the reader tries to make it confess an answer.",
+    "source_note": "Strange analogy tied to chapter 11's two-stage retrieval and reading architecture."
+  },
+  {
+    "id": "ch11-l2-03",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "hallucination mitigation",
+    "weirdness_level": 2,
+    "fact": "RAG is a leash on a hallucinating answer machine: not perfect, but it pulls generation back toward the retrieved text when the model starts wandering.",
+    "source_note": "Strange analogy tied to chapter 11's motivation for grounding QA in retrieved passages."
+  },
+  {
+    "id": "ch11-l3-01",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Some sea cucumbers defend themselves by ejecting internal organs and later regenerating them.",
+    "source_note": "Unrelated factual source: Monterey Bay Aquarium, sea cucumber defense."
+  },
+  {
+    "id": "ch11-l3-02",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The immortal jellyfish can revert from its adult form back to an earlier life stage under stress.",
+    "source_note": "Unrelated factual source: American Museum of Natural History, Turritopsis dohrnii."
+  },
+  {
+    "id": "ch11-l3-03",
+    "chapter_number": 11,
+    "chapter_title": "Information Retrieval and Retrieval-Augmented Generation",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Greenland sharks may live for centuries, making some individuals older than many modern countries.",
+    "source_note": "Unrelated factual source: NOAA Ocean Exploration, Greenland shark longevity."
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch18-l0-01",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Constituency",
+    "weirdness_level": 0,
+    "fact": "Constituency is the idea that groups of consecutive words can function as single syntactic units inside a sentence.",
+    "source_note": "Paraphrased from data/jurafsky_chapters.json, section 18.1."
+  },
+  {
+    "id": "ch18-l0-02",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Context-free grammars",
+    "weirdness_level": 0,
+    "fact": "A context-free grammar consists of non-terminals, terminals, productions, and a designated start symbol.",
+    "source_note": "Paraphrased from data/jurafsky_chapters.json, section 18.2.1."
+  },
+  {
+    "id": "ch18-l0-03",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Parser evaluation",
+    "weirdness_level": 0,
+    "fact": "Constituency parsers are evaluated by comparing predicted constituents against gold treebank constituents using labeled precision, labeled recall, F1, and crossing brackets.",
+    "source_note": "Paraphrased from data/jurafsky_chapters.json, section 18.8."
+  },
+  {
+    "id": "ch18-l1-01",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Parse trees",
+    "weirdness_level": 1,
+    "fact": "A parse tree gives a sentence a little family tree, showing which word groups share the same syntactic parent.",
+    "source_note": "Playful paraphrase based on data/jurafsky_chapters.json, sections 18.1 and 18.2."
+  },
+  {
+    "id": "ch18-l1-02",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "CKY parsing",
+    "weirdness_level": 1,
+    "fact": "CKY works up from tiny spans like a patient puzzle solver, filling a chart before trying to assemble the whole sentence.",
+    "source_note": "Playful paraphrase based on data/jurafsky_chapters.json, section 18.6."
+  },
+  {
+    "id": "ch18-l1-03",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Structural ambiguity",
+    "weirdness_level": 1,
+    "fact": "Structural ambiguity happens when the same words can wear more than one perfectly legal bracket outfit.",
+    "source_note": "Playful paraphrase based on data/jurafsky_chapters.json, section 18.5."
+  },
+  {
+    "id": "ch18-l2-01",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Chomsky normal form",
+    "weirdness_level": 2,
+    "fact": "Chomsky normal form makes every grammar rule pass through a narrow syntax gate: two non-terminals enter, or one terminal whispers alone.",
+    "source_note": "Strange analogy based on data/jurafsky_chapters.json, section 18.4."
+  },
+  {
+    "id": "ch18-l2-02",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Span-based parsing",
+    "weirdness_level": 2,
+    "fact": "A span-based neural parser treats a sentence like a row of sealed rooms, scoring each stretch to decide which rooms contain a constituent.",
+    "source_note": "Strange analogy based on data/jurafsky_chapters.json, section 18.7."
+  },
+  {
+    "id": "ch18-l2-03",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "Head finding",
+    "weirdness_level": 2,
+    "fact": "Head-finding rules walk a parse tree and mark one word in each phrase as the grammatical pulse that keeps beating upward.",
+    "source_note": "Strange analogy based on data/jurafsky_chapters.json, section 18.9."
+  },
+  {
+    "id": "ch18-l3-01",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Cotard delusion can make a person believe they are dead, missing organs, or no longer exist.",
+    "source_note": "Unrelated factual source: Cleveland Clinic, Cotard delusion."
+  },
+  {
+    "id": "ch18-l3-02",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Alien hand syndrome can make a person's hand perform actions that feel outside their conscious control.",
+    "source_note": "Unrelated factual source: Baylor College of Medicine, alien hand syndrome."
+  },
+  {
+    "id": "ch18-l3-03",
+    "chapter_number": 18,
+    "chapter_title": "Context-Free Grammars and Constituency Parsing",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Kuru is a prion disease linked to historical mortuary cannibalism practices in Papua New Guinea.",
+    "source_note": "Unrelated factual source: CDC, Kuru."
+  }
+]

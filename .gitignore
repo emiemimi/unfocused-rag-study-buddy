@@ -1,0 +1,8 @@
+.env
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+logs/
+CODEX_CONTRIBUTIONS.md
+report.tex

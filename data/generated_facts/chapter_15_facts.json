@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch15-l0-01",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "ASR task",
+    "weirdness_level": 0,
+    "fact": "Automatic speech recognition maps sampled acoustic speech signals into sequences of graphemes, words, or other text units.",
+    "source_note": "Paraphrased from chapter 15 summary and section 15.1."
+  },
+  {
+    "id": "ch15-l0-02",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "Acoustic features",
+    "weirdness_level": 0,
+    "fact": "Speech recognizers commonly convert raw waveforms into spectral representations such as log mel spectra before modeling.",
+    "source_note": "Paraphrased from chapter 15 summary and feature discussion."
+  },
+  {
+    "id": "ch15-l0-03",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "Evaluation",
+    "weirdness_level": 0,
+    "fact": "Word error rate evaluates ASR output by measuring the edit distance between a system hypothesis and a reference transcript.",
+    "source_note": "Paraphrased from section 15.6 and chapter 15 summary."
+  },
+  {
+    "id": "ch15-l1-01",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "Task difficulty",
+    "weirdness_level": 1,
+    "fact": "Recognizing yes or no is ASR on beginner mode; transcribing open-ended conversation is the boss fight with background noise.",
+    "source_note": "Playful phrasing based on section 15.1's discussion of vocabulary size and open-ended transcription."
+  },
+  {
+    "id": "ch15-l1-02",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "Encoder-decoder models",
+    "weirdness_level": 1,
+    "fact": "An encoder-decoder ASR model listens to a long parade of acoustic frames, then writes a much shorter line of text.",
+    "source_note": "Playful phrasing based on section 15.3.1."
+  },
+  {
+    "id": "ch15-l1-03",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "CTC",
+    "weirdness_level": 1,
+    "fact": "CTC lets the recognizer mumble blanks and repeated letters during decoding, then tidies the mess into a final label sequence.",
+    "source_note": "Playful phrasing based on section 15.5."
+  },
+  {
+    "id": "ch15-l2-01",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "HuBERT",
+    "weirdness_level": 2,
+    "fact": "HuBERT trains like a machine listening to masked pieces of speech and trying to identify the hidden acoustic tribe each frame belongs to.",
+    "source_note": "Strange analogy tied to section 15.4's discussion of self-supervised HuBERT training."
+  },
+  {
+    "id": "ch15-l2-02",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "Streaming ASR",
+    "weirdness_level": 2,
+    "fact": "A streaming recognizer is forced to carve a transcript from sound while the sentence is still alive and changing shape.",
+    "source_note": "Strange analogy tied to section 15.5.4 on streaming models."
+  },
+  {
+    "id": "ch15-l2-03",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "Word error rate",
+    "weirdness_level": 2,
+    "fact": "WER treats a transcript like a forensic scene, counting every missing word, impostor word, and swapped word left behind.",
+    "source_note": "Strange analogy tied to section 15.6."
+  },
+  {
+    "id": "ch15-l3-01",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Texas horned lizard can squirt blood from near its eyes as a defense against predators.",
+    "source_note": "Unrelated factual source: Texas Parks and Wildlife, horned lizard."
+  },
+  {
+    "id": "ch15-l3-02",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Bombardier beetles defend themselves by spraying hot, irritating chemicals from their abdomen.",
+    "source_note": "Unrelated factual source: Encyclopaedia Britannica, bombardier beetle."
+  },
+  {
+    "id": "ch15-l3-03",
+    "chapter_number": 15,
+    "chapter_title": "Automatic Speech Recognition",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Tardigrades have survived exposure to the vacuum of space in experiments.",
+    "source_note": "Unrelated factual source: European Space Agency, tardigrades in space."
+  }
+]

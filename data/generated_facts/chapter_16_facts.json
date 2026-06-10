@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch16-l0-01",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "text-to-speech task",
+    "weirdness_level": 0,
+    "fact": "Text-to-speech is the task of converting written text into a spoken audio waveform, often in a specified or prompted voice.",
+    "source_note": "Jurafsky & Martin chapter 16, Text-to-Speech overview"
+  },
+  {
+    "id": "ch16-l0-02",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "neural audio codecs",
+    "weirdness_level": 0,
+    "fact": "Modern TTS systems can use a neural audio codec to encode speech into discrete audio tokens and decode those tokens back into a waveform.",
+    "source_note": "Jurafsky & Martin chapter 16.2, Using a codec to learn discrete audio tokens"
+  },
+  {
+    "id": "ch16-l0-03",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "tts evaluation",
+    "weirdness_level": 0,
+    "fact": "TTS systems are commonly evaluated by asking human listeners to rate synthesized utterances with mean opinion scores.",
+    "source_note": "Jurafsky & Martin chapter 16.4, TTS Evaluation"
+  },
+  {
+    "id": "ch16-l1-01",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "conditional generation",
+    "weirdness_level": 1,
+    "fact": "A neural TTS system can treat text as the script, a voice sample as the costume, and generated audio tokens as the actor learning the lines.",
+    "source_note": "Jurafsky & Martin chapter 16.3, VALL-E: Generating audio with 2-stage LM"
+  },
+  {
+    "id": "ch16-l1-02",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "residual vector quantization",
+    "weirdness_level": 1,
+    "fact": "Residual vector quantization builds a speech code in layers, like drawing the big outline of a sound first and then adding increasingly picky corrections.",
+    "source_note": "Jurafsky & Martin chapter 16.2.3, Residual Vector Quantization"
+  },
+  {
+    "id": "ch16-l1-03",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "wake word detection",
+    "weirdness_level": 1,
+    "fact": "Wake word detection is the tiny bouncer at the edge device, listening for one magic phrase before letting the larger assistant pay attention.",
+    "source_note": "Jurafsky & Martin chapter 16.5, Other speech tasks"
+  },
+  {
+    "id": "ch16-l2-01",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "voice prompting",
+    "weirdness_level": 2,
+    "fact": "A prompted TTS model can turn a short voice sample into a kind of acoustic fingerprint that the generated sentence wears like borrowed skin.",
+    "source_note": "Jurafsky & Martin chapter 16.3, VALL-E: Generating audio with 2-stage LM"
+  },
+  {
+    "id": "ch16-l2-02",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "audio token generation",
+    "weirdness_level": 2,
+    "fact": "Discrete audio tokens are chopped-up traces of speech that a language model reassembles into something that sounds less like a ransom note and more like a voice.",
+    "source_note": "Jurafsky & Martin chapter 16.2, Using a codec to learn discrete audio tokens"
+  },
+  {
+    "id": "ch16-l2-03",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "speaker diarization",
+    "weirdness_level": 2,
+    "fact": "Speaker diarization carves a long recording into labeled turns, like asking the walls to remember exactly which voice occupied each second.",
+    "source_note": "Jurafsky & Martin chapter 16.5, Other speech tasks"
+  },
+  {
+    "id": "ch16-l3-01",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In some deep-sea anglerfish species, the tiny male fuses to the female and becomes a permanent reproductive attachment.",
+    "source_note": "Unrelated factual source: Natural History Museum, anglerfish reproduction."
+  },
+  {
+    "id": "ch16-l3-02",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Barnacles are fixed in place but can have extremely long penises relative to body size so they can reach nearby mates.",
+    "source_note": "Unrelated factual source: Smithsonian Ocean, barnacle reproduction."
+  },
+  {
+    "id": "ch16-l3-03",
+    "chapter_number": 16,
+    "chapter_title": "Text-to-Speech",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "Bed bugs reproduce by traumatic insemination, where the male pierces the female's abdomen to inject sperm.",
+    "source_note": "Unrelated factual source: University of Minnesota Extension, bed bug biology."
+  }
+]

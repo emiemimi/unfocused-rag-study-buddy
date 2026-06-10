@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch24-l0-01",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Discourse coherence",
+    "weirdness_level": 0,
+    "fact": "Discourse coherence is the structure that makes a group of sentences function as a connected discourse rather than as unrelated sentence fragments.",
+    "source_note": "Paraphrased from chapter 24 introduction."
+  },
+  {
+    "id": "ch24-l0-02",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Coherence relations",
+    "weirdness_level": 0,
+    "fact": "Coherence relations describe systematic links between text spans, such as reason, elaboration, evidence, attribution, and list.",
+    "source_note": "Paraphrased from chapter 24 section 24.1."
+  },
+  {
+    "id": "ch24-l0-03",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Entity-based coherence",
+    "weirdness_level": 0,
+    "fact": "Entity-based coherence models estimate coherence by tracking which discourse entities remain salient across nearby sentences.",
+    "source_note": "Paraphrased from chapter 24 sections 24.3 and summary."
+  },
+  {
+    "id": "ch24-l1-01",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Local coherence",
+    "weirdness_level": 1,
+    "fact": "Local coherence is the quiet usher that tells one sentence why the next sentence just walked into the room.",
+    "source_note": "Playful phrasing based on chapter 24 introduction and examples 24.1-24.2."
+  },
+  {
+    "id": "ch24-l1-02",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Rhetorical Structure Theory",
+    "weirdness_level": 1,
+    "fact": "RST gives paragraphs a family tree: nuclei carry the main point, while satellites show up with reasons, evidence, and useful details.",
+    "source_note": "Playful phrasing based on chapter 24 section 24.1.1."
+  },
+  {
+    "id": "ch24-l1-03",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Penn Discourse TreeBank",
+    "weirdness_level": 1,
+    "fact": "The PDTB listens for connective breadcrumbs like because, although, when, since, and as a result before labeling the relation between spans.",
+    "source_note": "Playful phrasing based on chapter 24 section 24.1.2."
+  },
+  {
+    "id": "ch24-l2-01",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "EDU segmentation",
+    "weirdness_level": 2,
+    "fact": "EDU segmentation slices discourse into clause-sized specimens so a parser can pin the paragraph's connective tissue to a board.",
+    "source_note": "Unsettling analogy tied to chapter 24 section 24.2."
+  },
+  {
+    "id": "ch24-l2-02",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Entity grids",
+    "weirdness_level": 2,
+    "fact": "An entity grid is a little morgue drawer for nouns, recording whether each one returns as a subject, object, bystander, or absence.",
+    "source_note": "Unsettling analogy tied to chapter 24 section 24.3.2."
+  },
+  {
+    "id": "ch24-l2-03",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "Argument mining",
+    "weirdness_level": 2,
+    "fact": "Argument mining tags claims and premises like evidence bags, then lets SUPPORT and ATTACK arrows reconstruct the essay's crime scene.",
+    "source_note": "Unsettling analogy tied to chapter 24 section 24.5.1."
+  },
+  {
+    "id": "ch24-l3-01",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Maunsell sea forts still stand in the Thames Estuary like rusted metal insects from a discarded war dream.",
+    "source_note": "Unrelated factual source: Historic England, Maunsell forts."
+  },
+  {
+    "id": "ch24-l3-02",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Voynich manuscript is a real illustrated codex written in an undeciphered script that still resists confident interpretation.",
+    "source_note": "Unrelated factual source: Beinecke Rare Book and Manuscript Library, Voynich manuscript."
+  },
+  {
+    "id": "ch24-l3-03",
+    "chapter_number": 24,
+    "chapter_title": "Discourse Coherence",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In 1962, a laughter outbreak in Tanganyika spread through schools and lasted for months before fading.",
+    "source_note": "Unrelated factual source: BBC Future, Tanganyika laughter epidemic."
+  }
+]

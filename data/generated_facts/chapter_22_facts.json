@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch22-l0-01",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "affective meaning",
+    "weirdness_level": 0,
+    "fact": "Affective meaning includes the sentiment, emotion, mood, stance, personality, and attitudes conveyed by language.",
+    "source_note": "Paraphrased from chapter 22's introduction to affective meaning."
+  },
+  {
+    "id": "ch22-l0-02",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "emotion representation",
+    "weirdness_level": 0,
+    "fact": "Emotion in NLP is commonly represented either with discrete emotion categories or with dimensions such as valence, arousal, and dominance.",
+    "source_note": "Paraphrased from chapter 22's discussion of defining and modeling emotion."
+  },
+  {
+    "id": "ch22-l0-03",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "lexicon construction",
+    "weirdness_level": 0,
+    "fact": "Affect lexicons can be created by hand annotation, semi-supervised expansion from seed words, or supervised learning from signals such as review ratings.",
+    "source_note": "Paraphrased from chapter 22's coverage of methods for building sentiment and affect lexicons."
+  },
+  {
+    "id": "ch22-l1-01",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "sentiment lexicons",
+    "weirdness_level": 1,
+    "fact": "A sentiment lexicon gives words tiny mood labels, so excellent walks in with a smile and awful arrives carrying its own rain cloud.",
+    "source_note": "Playful phrasing based on chapter 22's explanation of sentiment lexicons."
+  },
+  {
+    "id": "ch22-l1-02",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "lexical weighting",
+    "weirdness_level": 1,
+    "fact": "Count-based lexicon methods can notice that some words keep showing up at the happy table while others keep sitting with the one-star reviews.",
+    "source_note": "Playful phrasing based on chapter 22's discussion of learning word weights from labeled text and ratings."
+  },
+  {
+    "id": "ch22-l1-03",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "connotation frames",
+    "weirdness_level": 1,
+    "fact": "Connotation frames are stage directions for verbs, hinting who sounds powerful, liked, blamed, pitied, or admired in a sentence.",
+    "source_note": "Playful phrasing based on chapter 22's treatment of connotation frames."
+  },
+  {
+    "id": "ch22-l2-01",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "rule-based sentiment",
+    "weirdness_level": 2,
+    "fact": "A rule-based sentiment classifier can work like a dim courtroom where positive and negative words pile up evidence until one side becomes the verdict.",
+    "source_note": "Unsettling analogy based on chapter 22's description of lexicon-count classifiers."
+  },
+  {
+    "id": "ch22-l2-02",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "seed expansion",
+    "weirdness_level": 2,
+    "fact": "Seed-based lexicon induction is like dropping emotional dye into a map of words and watching nearby terms slowly stain themselves positive or negative.",
+    "source_note": "Unsettling analogy based on chapter 22's discussion of semi-supervised lexicon expansion."
+  },
+  {
+    "id": "ch22-l2-03",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "entity-directed affect",
+    "weirdness_level": 2,
+    "fact": "Entity-directed sentiment asks which noun the sentence is quietly rewarding, accusing, or leaving outlined in chalk after the verb is done.",
+    "source_note": "Unsettling analogy based on chapter 22's account of affect and connotation directed toward participants."
+  },
+  {
+    "id": "ch22-l3-01",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "The Great Stink of 1858 made London's sewage-polluted Thames so foul that Parliament was pressured into major sewer reform.",
+    "source_note": "Unrelated factual source: UK Parliament, Great Stink."
+  },
+  {
+    "id": "ch22-l3-02",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In forced rhubarb sheds, rhubarb grows in darkness so quietly that workers can reportedly hear the stalks creak as they grow.",
+    "source_note": "Unrelated factual source: BBC Travel, Yorkshire forced rhubarb."
+  },
+  {
+    "id": "ch22-l3-03",
+    "chapter_number": 22,
+    "chapter_title": "Lexicons for Sentiment, Affect, and Connotation",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "A corpse flower bloom can smell so much like decay that crowds line up to smell it on purpose.",
+    "source_note": "Unrelated factual source: United States Botanic Garden, corpse flower."
+  }
+]

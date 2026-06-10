@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ch03-l0-01",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "language model probabilities",
+    "weirdness_level": 0,
+    "fact": "A language model assigns a probability distribution over possible next words and can also assign a probability to an entire word or token sequence.",
+    "source_note": "Paraphrased from chapter 3 introduction."
+  },
+  {
+    "id": "ch03-l0-02",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "Markov assumption",
+    "weirdness_level": 0,
+    "fact": "An n-gram model approximates a word's full history with a fixed window of preceding words, making it a Markov model.",
+    "source_note": "Paraphrased from section 3.1.1 and summary."
+  },
+  {
+    "id": "ch03-l0-03",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "perplexity",
+    "weirdness_level": 0,
+    "fact": "Perplexity evaluates a language model by using the inverse probability of the test set, normalized by the number of words or tokens.",
+    "source_note": "Paraphrased from section 3.3 and summary."
+  },
+  {
+    "id": "ch03-l1-01",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "next-word prediction",
+    "weirdness_level": 1,
+    "fact": "A bigram model predicts the next word with a tiny memory: it peeks at only the previous word and then makes its best statistical guess.",
+    "source_note": "Playful phrasing based on section 3.1.1."
+  },
+  {
+    "id": "ch03-l1-02",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "sampling",
+    "weirdness_level": 1,
+    "fact": "Sampling from an n-gram model lets high-probability words get more tickets in the sentence lottery, while rare choices still sneak into the drawing.",
+    "source_note": "Playful phrasing based on section 3.4."
+  },
+  {
+    "id": "ch03-l1-03",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "interpolation",
+    "weirdness_level": 1,
+    "fact": "Interpolation lets unigram, bigram, and trigram models share the microphone, with learned weights deciding who gets heard most.",
+    "source_note": "Playful phrasing based on section 3.6.3."
+  },
+  {
+    "id": "ch03-l2-01",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "zero probabilities",
+    "weirdness_level": 2,
+    "fact": "Without smoothing, one unseen word sequence can turn the probability of a whole test set into a locked cellar with no stairs out.",
+    "source_note": "Strange analogy based on section 3.6."
+  },
+  {
+    "id": "ch03-l2-02",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "overfitting",
+    "weirdness_level": 2,
+    "fact": "A high-order n-gram model can memorize its training corpus like wallpaper that still shows the shape of every portrait ever hung on it.",
+    "source_note": "Strange analogy based on section 3.5."
+  },
+  {
+    "id": "ch03-l2-03",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "stupid backoff",
+    "weirdness_level": 2,
+    "fact": "Stupid backoff handles a missing trigram by retreating to shorter histories, like a probability clerk sliding case files into smaller and smaller drawers.",
+    "source_note": "Strange analogy based on section 3.6.4."
+  },
+  {
+    "id": "ch03-l3-01",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In 1726, Mary Toft convinced several doctors that she had given birth to rabbits before the hoax collapsed.",
+    "source_note": "Unrelated factual source: Encyclopaedia Britannica, Mary Toft."
+  },
+  {
+    "id": "ch03-l3-02",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "In 1978, physicist Anatoli Bugorski survived after a proton beam from a particle accelerator passed through his head.",
+    "source_note": "Unrelated factual source: The Atlantic, Anatoli Bugorski particle accelerator accident."
+  },
+  {
+    "id": "ch03-l3-03",
+    "chapter_number": 3,
+    "chapter_title": "N-gram Language Models",
+    "topic": "unrelated weird fact",
+    "weirdness_level": 3,
+    "fact": "A chicken known as Mike the Headless Chicken lived for months after a botched slaughter left enough brainstem to keep it alive.",
+    "source_note": "Unrelated factual source: BBC, Mike the Headless Chicken."
+  }
+]
