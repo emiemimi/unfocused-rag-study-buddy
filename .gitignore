@@ -6,3 +6,6 @@ __pycache__/
 logs/
 CODEX_CONTRIBUTIONS.md
 report.tex
+*.mov
+*.mp4
+*.m4v
