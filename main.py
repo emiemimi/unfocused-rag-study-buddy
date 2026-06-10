@@ -146,11 +146,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-#TODO: test the heartbeat functions as it should
-#TODO: learn about threading and implement it
-#TODO: find skills that would be interesting to implement
-#TODO: find a list of weird random facts, feed it to the agent
-#TODO: make? a list of relevant good-to-know facts, feed it to the agent
-#TODO: find out how to feed Jurafsky & Martin to the agent, and do it
